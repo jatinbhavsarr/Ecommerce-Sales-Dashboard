@@ -60,7 +60,7 @@ The owner of Madhav Store wants to create a dashboard to track and analyze onlin
 ## 🖼️ Dashboard Preview
 | Ecommerce Store Data Analysis |
 |-------------|-------------|
-| ![Ecommerce Store Data Analysis](https://github.com/MadhurDwivedi/E_commerce_Sales_Profitability_Dashboard/blob/main/Ecommerce%20Store%20Data%20Analysis-%20Report.png) |
+| ![Ecommerce Store Data Analysis](https://github.com/MadhurDwivedi/E_commerce_Sales_Profitability_Dashboard/blob/main/Ecommerce%20Store%20Data%20Analysis-%20Report.png)
 
 ---
 
